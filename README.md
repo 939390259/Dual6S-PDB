@@ -4,14 +4,16 @@
 
 完整说明见 [docs/项目说明.md](docs/项目说明.md)。
 
-![外壳建模图](images/外壳建模图.jpg)
+![实物照片](images/photo.jpg)
+
+![外壳建模图](images/enclosure_model.jpg)
 
 ## 目录
 
 | 路径 | 内容 |
 | --- | --- |
 | `hardware/Dual6S_PDB_6xXT30_CAN.epro2` | 嘉立创EDA 专业版工程（原理图 P1 和 PCB） |
-| `enclosure/外壳.step` | 外壳 STEP 模型 |
+| `enclosure/enclosure.step` | 外壳 STEP 模型 |
 | `images/` | 原理图、PCB 和外壳图片 |
 | `docs/项目说明.md` | 项目说明、接口定义、BOM |
 
